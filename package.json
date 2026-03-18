@@ -29,7 +29,7 @@
   "dependencies": {
     "@azure/identity": "^4.6.0",
     "@microsoft/microsoft-graph-client": "^3.0.7",
-    "@slack/web-api": "^7.8.0",
+    "@slack/web-api": "^7.15.0",
     "bottleneck": "^2.19.5",
     "commander": "^14.0.3",
     "dotenv": "^17.3.1"
